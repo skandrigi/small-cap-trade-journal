@@ -1,0 +1,21 @@
+{
+  "date": "YYYY-MM-DD",
+  "ticker": "TICKER",
+  "company": "Company Name",
+  "side": "BUY or SELL",
+  "final_status": "FILLED, PARTIALLY_FILLED, or CANCELED",
+  "shares": 0,
+  "average_fill_price": 0.0,
+  "gross_notional": 0.0,
+  "strategy": "news-driven exchange-listed small-cap",
+  "catalyst_summary": "Short, factual summary of the verified catalyst.",
+  "source_urls": [
+    "Primary source URL",
+    "Independent source URL"
+  ],
+  "thesis": "Why the setup qualified.",
+  "risk_level": 0.0,
+  "target_level": 0.0,
+  "post_trade_note": "What happened and what to learn.",
+  "disclaimer": "Personal trading journal. Not investment advice."
+}

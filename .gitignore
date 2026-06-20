@@ -1,0 +1,12 @@
+# Never publish credentials or private Robinhood data
+private/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.csv
+*.pdf
+raw-robinhood-data/
+account-exports/
+.DS_Store
