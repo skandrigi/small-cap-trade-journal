@@ -1,0 +1,23 @@
+{
+  "fictional": true,
+  "record_purpose": "Test fixture only; this does not represent a real trade.",
+  "date": "2026-06-20",
+  "ticker": "TEST",
+  "company": "Fictional Test Corporation",
+  "side": "BUY",
+  "final_status": "FILLED",
+  "shares": 10,
+  "average_fill_price": 2.5,
+  "gross_notional": 25.0,
+  "strategy": "fictional news-driven exchange-listed small-cap test",
+  "catalyst_summary": "FICTIONAL: The imaginary company announced a fabricated test contract for journal-schema validation.",
+  "source_urls": [
+    "https://primary-source.invalid/fictional-test-announcement",
+    "https://independent-source.invalid/fictional-test-coverage"
+  ],
+  "thesis": "FICTIONAL: A made-up catalyst and liquidity profile qualified this synthetic setup for testing only.",
+  "risk_level": 2.1,
+  "target_level": 3.0,
+  "post_trade_note": "FICTIONAL: Ten synthetic shares were recorded as filled at $2.50 solely to validate the public journal format.",
+  "disclaimer": "Personal trading journal. Not investment advice."
+}
